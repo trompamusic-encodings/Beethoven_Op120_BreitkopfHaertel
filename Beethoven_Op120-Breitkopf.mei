@@ -45051,7 +45051,7 @@
                            </staff>
                            <slur xml:id="slur-0000000599111405" curvedir="above" endid="#chord-0000000552667257" startid="#chord-0000002134705384"/>
                            <dynam xml:id="dynam-0000001870818670" tstamp="3.000000" vgrp="40" place="between" staff="1 2">pp</dynam>
-                           <dir xml:id="dir-0000001904011139" place="between" staff="1 2" tstamp="0.500000" tstamp2="0m+2.5000" vgrp="200" sameas="#dir-0000001904011138"/>
+                           <dynam xml:id="dir-0000001904011139" extender="true" place="between" staff="1 2" tstamp="0.500000" tstamp2="0m+2.5000" vgrp="200" sameas="#dir-0000001904011138"/>
                            <slur xml:id="slur-0000001863883356" curvedir="below" endid="#chord-0000001769189590" startid="#chord-0000000810238772"/>
                            <fermata xml:id="fermata-0000000598117435" form="norm" place="above" staff="1" startid="#chord-0000001769189590"/>
                            <hairpin xml:id="hairpin-0000001253020700" form="dim" place="between" staff="1 2" tstamp="2.500000" tstamp2="0m+2.9500" vgrp="239"/>
